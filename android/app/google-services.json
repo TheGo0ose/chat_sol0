@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "558643209305",
+    "project_id": "chat-yana",
+    "storage_bucket": "chat-yana.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558643209305:android:d89001e794d26f54cb7d48",
+        "android_client_info": {
+          "package_name": "com.example.chat_solo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmxUeRD39bVYG0NR_9Z4BQ_8DqqCVWjTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
